@@ -53,3 +53,8 @@ code { font: 14px ui-monospace, SFMono-Regular, Menlo, monospace; background: va
 html:not(.js) section.lang + section.lang { margin-top: 64px; padding-top: 24px; border-top: 1px solid var(--line); }
 .js .lang-label { display: none; }
 footer { margin-top: 64px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+
+/* 스크린샷: 옆으로 넘겨 보는 띠 (페이지는 가로로 밀리지 않고 이 줄만 스크롤) */
+.shots { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; margin: 24px 0 8px; padding-bottom: 8px; overscroll-behavior-x: contain; }
+.shots img { flex: 0 0 92%; width: 92%; height: auto; scroll-snap-align: start; border-radius: 10px; border: 1px solid var(--line, rgba(127,127,127,.25)); }
+.shots:focus-visible { outline: 2px solid var(--accent, #0a84ff); outline-offset: 4px; border-radius: 10px; }
