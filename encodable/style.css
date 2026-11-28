@@ -55,7 +55,20 @@ html:not(.js) section.lang + section.lang { margin-top: 64px; padding-top: 24px;
 .js .lang-label { display: none; }
 footer { margin-top: 64px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
 
-/* 스크린샷: 옆으로 넘겨 보는 띠 (페이지는 가로로 밀리지 않고 이 줄만 스크롤) */
-.shots { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; margin: 24px 0 8px; padding-bottom: 8px; overscroll-behavior-x: contain; }
-.shots img { flex: 0 0 92%; width: 92%; height: auto; scroll-snap-align: start; border-radius: 10px; border: 1px solid var(--line, rgba(127,127,127,.25)); }
-.shots:focus-visible { outline: 2px solid var(--accent, #0a84ff); outline-offset: 4px; border-radius: 10px; }
+/* 스크린샷: 한 장씩 (휴대폰은 밀어서, 마우스는 ‹ › 버튼·점). JS가 없으면 그냥 가로 스크롤 띠 */
+.gallery { position: relative; margin: 24px 0 8px; }
+.shots { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; border: 1px solid var(--line); border-radius: 10px; }
+.shots img { flex: 0 0 100%; width: 100%; height: auto; scroll-snap-align: center; }
+.shots.enhanced { scrollbar-width: none; }
+.shots.enhanced::-webkit-scrollbar { display: none; }
+.shots:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.gallery .shot-btn { position: absolute; top: 50%; transform: translateY(-50%); width: 40px; height: 40px; border: 0; border-radius: 50%; background: rgba(0, 0, 0, .45); color: #fff; font: 24px/40px sans-serif; text-align: center; padding: 0; cursor: pointer; }
+.gallery .shot-btn:hover { background: rgba(0, 0, 0, .65); }
+.gallery .shot-btn:disabled { opacity: 0; pointer-events: none; }
+.gallery .shot-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.gallery .prev { left: 10px; }
+.gallery .next { right: 10px; }
+.dots { display: flex; justify-content: center; gap: 10px; margin-top: 12px; }
+.dots button { width: 9px; height: 9px; padding: 0; border: 0; border-radius: 50%; background: var(--line); cursor: pointer; }
+.dots button[aria-current="true"] { background: var(--accent); }
+@media (max-width: 600px) { .gallery .shot-btn { display: none; } }

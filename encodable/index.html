@@ -12,7 +12,7 @@
 <link rel="alternate" hreflang="fr" href="https://apps.createworld.net/encodable/?lang=fr">
 <link rel="alternate" hreflang="x-default" href="https://apps.createworld.net/encodable/">
 <link rel="icon" href="icon.png">
-<link rel="stylesheet" href="style.css?v=68207ef">
+<link rel="stylesheet" href="style.css?v=e265120">
 </head>
 <body>
 <main>
@@ -400,6 +400,69 @@
       ev.preventDefault();
       show(this.getAttribute('data-lang'), true);
     });
+  }
+})();
+</script>
+<script>
+/* 스크린샷 띠 → 한 장씩 보기: ‹ › 버튼, 점, 키보드 ←→ (밀어서 넘기기는 그대로) */
+(function () {
+  var L = {
+    ko: ['이전', '다음', '스크린샷'], ja: ['前へ', '次へ', 'スクリーンショット'], en: ['Previous', 'Next', 'Screenshot'],
+    es: ['Anterior', 'Siguiente', 'Captura'], fr: ['Précédente', 'Suivante', 'Capture']
+  };
+  var strips = document.querySelectorAll('.shots');
+  for (var s = 0; s < strips.length; s++) setup(strips[s]);
+  function setup(strip) {
+    var sec = strip.closest('section.lang');
+    var t = L[(sec && sec.lang) || 'en'] || L.en;
+    var imgs = strip.querySelectorAll('img');
+    var wrap = document.createElement('div');
+    wrap.className = 'gallery';
+    strip.parentNode.insertBefore(wrap, strip);
+    wrap.appendChild(strip);
+    strip.classList.add('enhanced');
+    function btn(cls, label, text) {
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'shot-btn ' + cls; b.setAttribute('aria-label', label); b.textContent = text;
+      wrap.appendChild(b);
+      return b;
+    }
+    var prev = btn('prev', t[0], '‹'), next = btn('next', t[1], '›');
+    var dots = document.createElement('div');
+    dots.className = 'dots';
+    var dotBtns = [];
+    for (var i = 0; i < imgs.length; i++) {
+      var d = document.createElement('button');
+      d.type = 'button'; d.setAttribute('aria-label', t[2] + ' ' + (i + 1));
+      d.addEventListener('click', go.bind(null, i));
+      dots.appendChild(d); dotBtns.push(d);
+    }
+    wrap.parentNode.insertBefore(dots, wrap.nextSibling);
+    function cur() { return strip.clientWidth ? Math.round(strip.scrollLeft / strip.clientWidth) : 0; }
+    function go(i) {
+      i = Math.max(0, Math.min(imgs.length - 1, i));
+      strip.scrollTo({ left: i * strip.clientWidth, behavior: 'smooth' });
+      setTimeout(update, 600);
+    }
+    function update() {
+      var i = cur();
+      for (var k = 0; k < dotBtns.length; k++) dotBtns[k].setAttribute('aria-current', k === i ? 'true' : 'false');
+      prev.disabled = i <= 0; next.disabled = i >= imgs.length - 1;
+    }
+    prev.addEventListener('click', function () { go(cur() - 1); });
+    next.addEventListener('click', function () { go(cur() + 1); });
+    strip.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowLeft') { go(cur() - 1); e.preventDefault(); }
+      if (e.key === 'ArrowRight') { go(cur() + 1); e.preventDefault(); }
+    });
+    var tick = false;
+    strip.addEventListener('scroll', function () {
+      if (tick) return; tick = true;
+      requestAnimationFrame(function () { tick = false; update(); });
+    });
+    strip.addEventListener('scrollend', update);
+    window.addEventListener('resize', update);
+    update();
   }
 })();
 </script>
