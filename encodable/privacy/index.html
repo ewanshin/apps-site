@@ -5,6 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Encodable 개인정보 처리방침</title>
 <meta name="description" content="Encodable 개인정보 처리방침 — 수집하는 개인정보가 없습니다. Privacy Policy — no data collected.">
+<link rel="alternate" hreflang="ko" href="https://apps.createworld.net/encodable/privacy/?lang=ko">
+<link rel="alternate" hreflang="ja" href="https://apps.createworld.net/encodable/privacy/?lang=ja">
+<link rel="alternate" hreflang="en" href="https://apps.createworld.net/encodable/privacy/?lang=en">
+<link rel="alternate" hreflang="es" href="https://apps.createworld.net/encodable/privacy/?lang=es">
+<link rel="alternate" hreflang="fr" href="https://apps.createworld.net/encodable/privacy/?lang=fr">
+<link rel="alternate" hreflang="x-default" href="https://apps.createworld.net/encodable/privacy/">
 <link rel="icon" href="../icon.png">
 <link rel="stylesheet" href="../style.css">
 </head>
@@ -13,10 +19,28 @@
 <header>
   <img src="../icon.png" alt="">
   <div>
-    <h1>개인정보 처리방침</h1>
-    <p class="tagline"><a href="../">Encodable</a> · <a href="#english">English</a></p>
+    <h1 data-t="heading">개인정보 처리방침</h1>
+    <p class="tagline"><a href="../" data-lang-href="../">Encodable</a></p>
   </div>
 </header>
+<nav class="langs" aria-label="Language">
+  <a href="?lang=ko" hreflang="ko" lang="ko" data-lang="ko">한국어</a>
+  <a href="?lang=ja" hreflang="ja" lang="ja" data-lang="ja">日本語</a>
+  <a href="?lang=en" hreflang="en" lang="en" data-lang="en">English</a>
+  <a href="?lang=es" hreflang="es" lang="es" data-lang="es">Español</a>
+  <a href="?lang=fr" hreflang="fr" lang="fr" data-lang="fr">Français</a>
+</nav>
+
+<!-- 한국어 (원본) -->
+<section class="lang" lang="ko" id="ko"
+  data-title="Encodable 개인정보 처리방침"
+  data-desc="Encodable 개인정보 처리방침 — 수집하는 개인정보가 없습니다."
+  data-heading="개인정보 처리방침">
+<p class="lang-label">한국어</p>
+<nav class="links">
+  <a href="../?lang=ko">Encodable 지원 페이지</a>
+  <a href="../?lang=ko#contact-ko">문의</a>
+</nav>
 
 <p>시행일: 2026년 11월 25일 (이전: 2026년 11월 8일)</p>
 <div class="card"><p><b>Encodable(이하 "앱")은 이용자의 개인정보를 수집하지 않습니다.</b></p></div>
@@ -50,45 +74,258 @@
 <p>이 방침이 바뀌면 이 페이지에 알립니다.</p>
 
 <h2>문의</h2>
-<p><a href="mailto:encodable-support@googlegroups.com">encodable-support@googlegroups.com</a> (<a href="../#contact">지원 페이지</a>)</p>
+<p><a href="mailto:encodable-support@googlegroups.com">encodable-support@googlegroups.com</a> (<a href="../?lang=ko#contact-ko">지원 페이지</a>)</p>
+</section>
 
-<p class="lang" id="english">English</p>
-<h2>Privacy Policy</h2>
+<!-- 日本語 -->
+<section class="lang" lang="ja" id="ja"
+  data-title="Encodable プライバシーポリシー"
+  data-desc="Encodable のプライバシーポリシー — 個人情報は収集しません。"
+  data-heading="プライバシーポリシー">
+<p class="lang-label">日本語</p>
+<nav class="links">
+  <a href="../?lang=ja">Encodable サポートページ</a>
+  <a href="../?lang=ja#contact-ja">お問い合わせ</a>
+</nav>
+
+<p>施行日: 2026年11月25日(以前の版: 2026年11月8日)</p>
+<div class="card"><p><b>Encodable(以下「本アプリ」)は、ユーザーの個人情報を収集しません。</b></p></div>
+
+<h2>収集する情報</h2>
+<p>ありません。本アプリにはアカウント、広告、分析ツール、トラッキング機能がなく、ユーザーを特定できる情報を開発者や第三者に送信することは一切ありません。</p>
+
+<h2>動画と音声</h2>
+<ul>
+  <li>ユーザーが追加した動画、音声、字幕ファイルは<b>ユーザーのMacの中だけ</b>で処理され、どこにもアップロードされません。</li>
+  <li>字幕の作成(音声認識)と翻訳もMacの中で行います。音声認識はMacにダウンロードしたwhisper.cppモデルで、翻訳はmacOSのApple翻訳(デバイス上での翻訳)で処理します。</li>
+  <li>結果のファイルはユーザーが指定したフォルダに保存されます。</li>
+</ul>
+
+<h2>インターネットの使用</h2>
+<p>本アプリがインターネットで接続する先は<b>huggingface.coの1か所だけ</b>で、音声認識モデルをダウンロードするときにのみ使います。</p>
+<ul>
+  <li>字幕設定を開くとダウンロードできるモデルの一覧を取得し、ユーザーが「ダウンロード」を押すとそのモデルファイルをダウンロードします。初めて字幕を作成するときに、無音区間の検出モデル(1MB未満)を一度だけダウンロードします。</li>
+  <li>このとき送信するのは一般的なWebリクエスト(ダウンロードするファイルのアドレス)だけで、動画・音声・字幕やユーザーの情報は送信しません。huggingface.coのサーバーの記録は同社のポリシーに従います。</li>
+  <li>翻訳の言語パックは、ユーザーが「言語パックを入手」を押すとmacOSがAppleからダウンロードします(本アプリが直接ダウンロードするものではありません)。</li>
+  <li>エンコードと字幕ファイルの追加はインターネットに接続しなくても行えます。</li>
+</ul>
+
+<h2>本アプリに保存される情報</h2>
+<p>設定(モード、保存先、字幕の言語、予想時間の補正値など)とダウンロードした音声認識モデルは、Mac上の本アプリ専用の領域(<code>~/Library/Containers/work.encodable.app</code>)にのみ保存されます。モデルは字幕設定で削除でき、アプリを削除すると一緒に削除されます。</p>
+
+<h2>子ども</h2>
+<p>本アプリは、子どもを含め、誰の個人情報も収集しません。</p>
+
+<h2>変更</h2>
+<p>本ポリシーを変更する場合は、このページでお知らせします。</p>
+
+<h2>お問い合わせ</h2>
+<p><a href="mailto:encodable-support@googlegroups.com">encodable-support@googlegroups.com</a>(<a href="../?lang=ja#contact-ja">サポートページ</a>)</p>
+</section>
+
+<!-- English -->
+<section class="lang" lang="en" id="en"
+  data-title="Encodable Privacy Policy"
+  data-desc="Encodable Privacy Policy — no personal information is collected."
+  data-heading="Privacy Policy">
+<p class="lang-label">English</p>
+<nav class="links">
+  <a href="../?lang=en">Encodable Support</a>
+  <a href="../?lang=en#contact-en">Contact</a>
+</nav>
+
 <p>Effective: November 25, 2026 (previous: November 8, 2026)</p>
 <div class="card"><p><b>Encodable ("the app") does not collect personal information.</b></p></div>
 
-<h3>Information we collect</h3>
+<h2>Information we collect</h2>
 <p>None. The app has no accounts, ads, analytics or tracking, and sends no information that could identify you to the developer or any third party.</p>
 
-<h3>Your videos and audio</h3>
+<h2>Your videos and audio</h2>
 <ul>
   <li>Videos, audio and subtitle files you add are processed <b>only on your Mac</b> and are never uploaded.</li>
-  <li>Subtitle generation (speech recognition) and translation also run on your Mac: recognition uses a whisper.cpp model downloaded to your Mac, and translation uses macOS's on-device Apple Translation.</li>
+  <li>Subtitle creation (speech recognition) and translation also run on your Mac: recognition uses a whisper.cpp model downloaded to your Mac, and translation uses macOS's on-device Apple Translation.</li>
   <li>Output files are saved to the folder you choose.</li>
 </ul>
 
-<h3>Network use</h3>
+<h2>Network use</h2>
 <p>The app connects to <b>one place only, huggingface.co</b>, and only to download speech recognition models.</p>
 <ul>
-  <li>Opening subtitle settings fetches the list of available models; pressing "받기" (Download) downloads that model file. A small voice-activity model (under 1 MB) is downloaded once the first time subtitles are generated.</li>
+  <li>Opening Subtitle settings fetches the list of available models; pressing "Download" downloads that model file. A small silence-detection model (under 1 MB) is downloaded once, the first time subtitles are created.</li>
   <li>Only ordinary web requests (the address of the file) are sent — never your videos, audio, subtitles or any information about you. huggingface.co's server logs are subject to its own policy.</li>
-  <li>Translation language packs are downloaded by macOS from Apple when you press "언어 팩 받기" (Download language pack); the app does not download them itself.</li>
+  <li>Translation language packs are downloaded by macOS from Apple when you press "Get language pack"; the app does not download them itself.</li>
   <li>Encoding and adding subtitle files work without the internet.</li>
 </ul>
 
-<h3>Data stored by the app</h3>
-<p>Settings (mode, output location, subtitle languages, time estimates) and downloaded speech recognition models are stored only in the app's container on your Mac (<code>~/Library/Containers/work.encodable.app</code>). Models can be deleted in subtitle settings and are removed with the app.</p>
+<h2>Data stored by the app</h2>
+<p>Settings (mode, save location, subtitle languages, time-estimate adjustments, etc.) and downloaded speech recognition models are stored only in the app's own container on your Mac (<code>~/Library/Containers/work.encodable.app</code>). Models can be deleted in Subtitle settings and are removed along with the app.</p>
 
-<h3>Children</h3>
+<h2>Children</h2>
 <p>The app does not collect personal information from anyone, including children.</p>
 
-<h3>Changes</h3>
+<h2>Changes</h2>
 <p>Changes to this policy will be posted on this page.</p>
 
-<h3>Contact</h3>
-<p><a href="mailto:encodable-support@googlegroups.com">encodable-support@googlegroups.com</a> (<a href="../#contact">support page</a>)</p>
+<h2>Contact</h2>
+<p><a href="mailto:encodable-support@googlegroups.com">encodable-support@googlegroups.com</a> (<a href="../?lang=en#contact-en">support page</a>)</p>
+</section>
+
+<!-- Español -->
+<section class="lang" lang="es" id="es"
+  data-title="Política de privacidad de Encodable"
+  data-desc="Política de privacidad de Encodable: no se recopila información personal."
+  data-heading="Política de privacidad">
+<p class="lang-label">Español</p>
+<nav class="links">
+  <a href="../?lang=es">Soporte de Encodable</a>
+  <a href="../?lang=es#contact-es">Contacto</a>
+</nav>
+
+<p>Fecha de entrada en vigor: 25 de noviembre de 2026 (anterior: 8 de noviembre de 2026)</p>
+<div class="card"><p><b>Encodable («la app») no recopila información personal.</b></p></div>
+
+<h2>Información que recopilamos</h2>
+<p>Ninguna. La app no tiene cuentas, anuncios, herramientas de análisis ni seguimiento, y no envía al desarrollador ni a terceros ninguna información que pueda identificarte.</p>
+
+<h2>Tus vídeos y audio</h2>
+<ul>
+  <li>Los vídeos, el audio y los archivos de subtítulos que añades se procesan <b>solo en tu Mac</b> y nunca se suben a ningún sitio.</li>
+  <li>La creación de subtítulos (reconocimiento de voz) y la traducción también se hacen en tu Mac: el reconocimiento usa un modelo de whisper.cpp descargado en tu Mac, y la traducción usa la Traducción de Apple de macOS, que funciona en el propio dispositivo.</li>
+  <li>Los archivos resultantes se guardan en la carpeta que elijas.</li>
+</ul>
+
+<h2>Uso de internet</h2>
+<p>La app se conecta a <b>un único sitio, huggingface.co</b>, y solo para descargar modelos de reconocimiento de voz.</p>
+<ul>
+  <li>Al abrir Ajustes de subtítulos se obtiene la lista de modelos disponibles; al pulsar «Descargar» se descarga ese archivo de modelo. La primera vez que se crean subtítulos se descarga una sola vez un pequeño modelo de detección de silencios (menos de 1 MB).</li>
+  <li>Solo se envían peticiones web normales (la dirección del archivo que se descarga), nunca tus vídeos, audio, subtítulos ni información sobre ti. Los registros del servidor de huggingface.co se rigen por su propia política.</li>
+  <li>Los paquetes de idioma para la traducción los descarga macOS desde Apple cuando pulsas «Obtener paquete de idioma»; la app no los descarga por sí misma.</li>
+  <li>La codificación y la adición de archivos de subtítulos funcionan sin internet.</li>
+</ul>
+
+<h2>Datos que guarda la app</h2>
+<p>Los ajustes (modo, ubicación de guardado, idiomas de subtítulos, valores de corrección del tiempo estimado, etc.) y los modelos de reconocimiento de voz descargados se guardan solo en el espacio propio de la app en tu Mac (<code>~/Library/Containers/work.encodable.app</code>). Los modelos se pueden eliminar en Ajustes de subtítulos y se borran junto con la app.</p>
+
+<h2>Menores</h2>
+<p>La app no recopila información personal de nadie, incluidos los menores.</p>
+
+<h2>Cambios</h2>
+<p>Si esta política cambia, lo publicaremos en esta página.</p>
+
+<h2>Contacto</h2>
+<p><a href="mailto:encodable-support@googlegroups.com">encodable-support@googlegroups.com</a> (<a href="../?lang=es#contact-es">página de soporte</a>)</p>
+</section>
+
+<!-- Français -->
+<section class="lang" lang="fr" id="fr"
+  data-title="Politique de confidentialité d’Encodable"
+  data-desc="Politique de confidentialité d’Encodable — aucune donnée personnelle n’est collectée."
+  data-heading="Politique de confidentialité">
+<p class="lang-label">Français</p>
+<nav class="links">
+  <a href="../?lang=fr">Assistance Encodable</a>
+  <a href="../?lang=fr#contact-fr">Contact</a>
+</nav>
+
+<p>Date d’entrée en vigueur : 25 novembre 2026 (version précédente : 8 novembre 2026)</p>
+<div class="card"><p><b>Encodable (« l’app ») ne collecte aucune donnée personnelle.</b></p></div>
+
+<h2>Informations collectées</h2>
+<p>Aucune. L’app n’a ni compte, ni publicité, ni outil d’analyse, ni pistage, et n’envoie au développeur ni à aucun tiers la moindre information permettant de vous identifier.</p>
+
+<h2>Vos vidéos et votre audio</h2>
+<ul>
+  <li>Les vidéos, l’audio et les fichiers de sous-titres que vous ajoutez sont traités <b>uniquement sur votre Mac</b> et ne sont jamais envoyés en ligne.</li>
+  <li>La création de sous-titres (reconnaissance vocale) et la traduction se font aussi sur votre Mac : la reconnaissance utilise un modèle whisper.cpp téléchargé sur votre Mac, et la traduction utilise la traduction d’Apple de macOS, effectuée sur l’appareil.</li>
+  <li>Les fichiers obtenus sont enregistrés dans le dossier de votre choix.</li>
+</ul>
+
+<h2>Utilisation d’Internet</h2>
+<p>L’app se connecte à <b>un seul site, huggingface.co</b>, et uniquement pour télécharger des modèles de reconnaissance vocale.</p>
+<ul>
+  <li>À l’ouverture des Réglages des sous-titres, l’app récupère la liste des modèles disponibles ; lorsque vous cliquez sur « Télécharger », elle télécharge le fichier du modèle. La première fois que des sous-titres sont créés, un petit modèle de détection des silences (moins de 1 Mo) est téléchargé une seule fois.</li>
+  <li>Seules des requêtes web ordinaires (l’adresse du fichier à télécharger) sont envoyées — jamais vos vidéos, votre audio, vos sous-titres ni aucune information vous concernant. Les journaux des serveurs de huggingface.co relèvent de sa propre politique.</li>
+  <li>Les packs de langue de traduction sont téléchargés par macOS depuis Apple lorsque vous cliquez sur « Obtenir le pack de langue » ; l’app ne les télécharge pas elle-même.</li>
+  <li>L’encodage et l’ajout de fichiers de sous-titres fonctionnent sans Internet.</li>
+</ul>
+
+<h2>Données enregistrées par l’app</h2>
+<p>Les réglages (mode, emplacement d’enregistrement, langues des sous-titres, valeurs de correction de la durée estimée, etc.) et les modèles de reconnaissance vocale téléchargés sont enregistrés uniquement dans l’espace réservé à l’app sur votre Mac (<code>~/Library/Containers/work.encodable.app</code>). Les modèles peuvent être supprimés dans les Réglages des sous-titres et sont effacés avec l’app.</p>
+
+<h2>Enfants</h2>
+<p>L’app ne collecte de données personnelles auprès de personne, y compris les enfants.</p>
+
+<h2>Modifications</h2>
+<p>Toute modification de cette politique sera publiée sur cette page.</p>
+
+<h2>Contact</h2>
+<p><a href="mailto:encodable-support@googlegroups.com">encodable-support@googlegroups.com</a> (<a href="../?lang=fr#contact-fr">page d’assistance</a>)</p>
+</section>
 
 <footer>© 2026 Ewan Shin</footer>
 </main>
+<script>
+(function () {
+  var LANGS = ['ko', 'ja', 'en', 'es', 'fr'];
+  var root = document.documentElement;
+  var sections = {};
+  var list = document.querySelectorAll('section.lang');
+  for (var i = 0; i < list.length; i++) sections[list[i].lang] = list[i];
+  var tabs = document.querySelectorAll('.langs a[data-lang]');
+  var desc = document.querySelector('meta[name="description"]');
+
+  function norm(code) {
+    var c = String(code || '').toLowerCase().split(/[-_]/)[0];
+    return LANGS.indexOf(c) >= 0 ? c : null;
+  }
+  function pick() {
+    var m = /[?&]lang=([^&#]*)/.exec(location.search);
+    var q = m && norm(decodeURIComponent(m[1]));
+    if (q) return q;
+    var h = /-(ko|ja|en|es|fr)$/.exec(location.hash);
+    if (h) return h[1];
+    if (location.hash === '#english') return 'en';
+    var prefs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language];
+    for (var j = 0; j < prefs.length; j++) {
+      var p = norm(prefs[j]);
+      if (p) return p;
+    }
+    return 'en';
+  }
+  function show(lang, updateUrl) {
+    var s = sections[lang];
+    if (!s) return;
+    for (var k in sections) sections[k].hidden = (k !== lang);
+    root.lang = lang;
+    if (s.dataset.title) document.title = s.dataset.title;
+    if (desc && s.dataset.desc) desc.setAttribute('content', s.dataset.desc);
+    var texts = document.querySelectorAll('[data-t]');
+    for (var t = 0; t < texts.length; t++) {
+      var v = s.getAttribute('data-' + texts[t].getAttribute('data-t'));
+      if (v) texts[t].textContent = v;
+    }
+    var hrefs = document.querySelectorAll('[data-lang-href]');
+    for (var r = 0; r < hrefs.length; r++) {
+      hrefs[r].setAttribute('href', hrefs[r].getAttribute('data-lang-href') + '?lang=' + lang);
+    }
+    for (var n = 0; n < tabs.length; n++) {
+      if (tabs[n].getAttribute('data-lang') === lang) tabs[n].setAttribute('aria-current', 'true');
+      else tabs[n].removeAttribute('aria-current');
+    }
+    if (updateUrl) {
+      try { history.replaceState(null, '', location.pathname + '?lang=' + lang); } catch (e) {}
+    }
+  }
+
+  root.classList.add('js');
+  show(pick(), false);
+  for (var b = 0; b < tabs.length; b++) {
+    tabs[b].addEventListener('click', function (ev) {
+      if (ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey || ev.button) return;
+      ev.preventDefault();
+      show(this.getAttribute('data-lang'), true);
+    });
+  }
+})();
+</script>
 </body>
 </html>
